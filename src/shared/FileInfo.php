@@ -73,7 +73,7 @@ class FileInfo extends \SplFileInfo {
      * @throws FileInfoException
      */
     #[\ReturnTypeWillChange]
-    public function getFileInfo($class_name = null): void {
+    public function getFileInfo($class_name = null): ?\SplFileInfo {
         throw new FileInfoException('getFileInfo not implemented', FileInfoException::NotImplemented);
     }
 
@@ -83,7 +83,7 @@ class FileInfo extends \SplFileInfo {
      * @throws FileInfoException
      */
     #[\ReturnTypeWillChange]
-    public function getPathInfo($class_name = null): void {
+    public function getPathInfo($class_name = null): ?\SplFileInfo {
         throw new FileInfoException('getPathInfo not implemented', FileInfoException::NotImplemented);
     }
 
