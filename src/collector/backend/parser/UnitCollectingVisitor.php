@@ -525,7 +525,7 @@ class UnitCollectingVisitor extends NodeVisitorAbstract implements TypeAwareInte
      *
      * @throws ParseErrorException
      */
-    private function setVariableDefaultValue(AbstractVariableObject $variable, Expr $default = null): void {
+    private function setVariableDefaultValue(AbstractVariableObject $variable, Expr|null $default = null): void {
         if ($default === null) {
             return;
         }
